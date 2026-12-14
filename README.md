@@ -1,6 +1,7 @@
 # DashWorld: Benchmarking Visual World Modeling on Dashboards
 
 [![Project Website](https://img.shields.io/badge/Project-Website-teal)](https://dashworldbench.github.io/)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.17885-b31b1b.svg)](https://arxiv.org/abs/2612.17885)
 
 **Authors:** Amirhossein Dabiriaghdam, Amirhossein Abaskohi, Mir Rayat Imtiaz Hossain, Adyesha Singhdeo, Lele Wang, and Giuseppe Carenini
 
@@ -25,11 +26,23 @@ DashWorld comprises five evaluation tasks:
 ## Paper and Project Website
 
 - [Project Website](https://dashworldbench.github.io/)
-- Paper: arXiv link coming soon.
+- [Paper (arXiv)](https://arxiv.org/abs/2612.17885)
 
 ## Citation
 
-If you use DashWorld in your research, please cite our paper. The BibTeX entry will be added once the arXiv preprint is available.
+If you use DashWorld in your research, please cite our paper:
+
+```bibtex
+@misc{dabiriaghdam2026dashworld,
+      title={DashWorld: Benchmarking Visual World Modeling on Dashboards}, 
+      author={Amirhossein Dabiriaghdam and Amirhossein Abaskohi and Mir Rayat Imtiaz Hossain and Adyesha Singhdeo and Lele Wang and Giuseppe Carenini},
+      year={2026},
+      eprint={2612.17885},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.17885}, 
+}
+```
 
 ## Contact
 
