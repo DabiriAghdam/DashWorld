@@ -23,6 +23,11 @@ DashWorld comprises five evaluation tasks:
 - **Describe the Future (DtF):** Describe the expected visual changes and preserved content.
 - **Describe the Action (DtA):** Infer and describe the action underlying a transition.
 
+
+https://github.com/user-attachments/assets/3ff83cc8-9c4a-4f76-90c4-d8660c2ac494
+
+
+
 ## Paper and Project Website
 
 - [Project Website](https://dashworldbench.github.io/)
